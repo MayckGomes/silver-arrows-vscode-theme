@@ -1,0 +1,145 @@
+{
+  "name": "Silver Arrows Carbon Dark",
+  "type": "dark",
+  "semanticHighlighting": true,
+  "colors": {
+    "editor.background": "#101417",
+    "editor.foreground": "#E5E5E5",
+    "editorCursor.foreground": "#00D2BE",
+    "editor.lineHighlightBackground": "#1A273288",
+    "editor.selectionBackground": "#00A19B44",
+    "editorLineNumber.foreground": "#565F64",
+    "editorLineNumber.activeForeground": "#00D2BE",
+    "editorIndentGuide.background1": "#231F20",
+    "editorIndentGuide.activeBackground1": "#00A19B88",
+
+    "activityBar.background": "#0B1F2A",
+    "activityBar.foreground": "#00D2BE",
+    "activityBar.inactiveForeground": "#6D6E71",
+    "activityBarBadge.background": "#00D2BE",
+    "activityBarBadge.foreground": "#101417",
+
+    "sideBar.background": "#0D1318",
+    "sideBar.foreground": "#C8CCCE",
+    "sideBarTitle.foreground": "#FFFFFF",
+    "sideBarSectionHeader.background": "#1A2732",
+
+    "titleBar.activeBackground": "#0B1F2A",
+    "titleBar.activeForeground": "#E5E5E5",
+    "statusBar.background": "#0B1F2A",
+    "statusBar.foreground": "#B5B5B5",
+    "statusBar.debuggingBackground": "#00A19B",
+    "statusBar.debuggingForeground": "#FFFFFF",
+
+    "tab.activeBackground": "#101417",
+    "tab.inactiveBackground": "#0D1318",
+    "tab.activeBorderTop": "#00D2BE",
+    "tab.activeForeground": "#FFFFFF",
+    "tab.inactiveForeground": "#6D6E71",
+
+    "panel.background": "#0D1318",
+    "panel.border": "#1A2732",
+    "terminal.background": "#0D1318",
+    "terminal.foreground": "#E5E5E5",
+    "terminal.ansiCyan": "#00D2BE",
+    "terminal.ansiBrightCyan": "#27F4D2",
+    "terminal.ansiYellow": "#FFD600",
+    "terminal.ansiRed": "#FF3B30",
+    "terminal.ansiWhite": "#C8CCCE"
+  },
+  "semanticTokenColors": {
+    "class": "#FACC15",
+    "enum": "#FACC15",
+    "interface": "#FACC15",
+    "struct": "#FACC15",
+    "type": "#FACC15",
+    "typeParameter": "#FDE047",
+    "function": "#38BDF8",
+    "method": "#38BDF8",
+    "decorator": "#C084FC",
+    "parameter": "#93C5FD",
+    "property": "#C8CCCE",
+    "variable": "#E5E5E5",
+    "variable.readonly": "#FB923C",
+    "enumMember": "#FB923C",
+    "namespace": "#A5B4FC",
+    "module": "#A5B4FC"
+  },
+  "tokenColors": [
+    {
+      "name": "Comentarios",
+      "scope": ["comment", "punctuation.definition.comment"],
+      "settings": { "foreground": "#6D6E71", "fontStyle": "italic" }
+    },
+    {
+      "name": "Keywords, Import e Controle (Petronas Green)",
+      "scope": ["keyword", "keyword.control", "keyword.control.import", "storage.type", "storage.modifier"],
+      "settings": { "foreground": "#00D2BE", "fontStyle": "bold" }
+    },
+    {
+      "name": "Nomes de Bibliotecas, Modulos e Pacotes (Periwinkle / Indigo Claro)",
+      "scope": ["entity.name.namespace", "entity.name.module", "entity.name.package", "support.other.module"],
+      "settings": { "foreground": "#A5B4FC" }
+    },
+    {
+      "name": "Strings (Emerald Mint)",
+      "scope": ["string", "constant.other.symbol"],
+      "settings": { "foreground": "#6EE7B7" }
+    },
+    {
+      "name": "Escape e Interpolacao em Strings",
+      "scope": ["constant.character.escape", "punctuation.section.embedded"],
+      "settings": { "foreground": "#FFD600" }
+    },
+    {
+      "name": "Numeros, Booleanos e Constantes (Amber Orange)",
+      "scope": ["constant.numeric", "constant.language", "support.constant"],
+      "settings": { "foreground": "#FB923C" }
+    },
+    {
+      "name": "Funcoes e Metodos (Telemetry Sky Blue)",
+      "scope": ["entity.name.function", "support.function", "meta.function-call"],
+      "settings": { "foreground": "#38BDF8" }
+    },
+    {
+      "name": "Classes, Tipos e Interfaces (Senna Gold)",
+      "scope": ["entity.name.type", "entity.name.class", "support.type", "support.class"],
+      "settings": { "foreground": "#FACC15" }
+    },
+    {
+      "name": "Decorators e Annotations (Violet)",
+      "scope": ["meta.decorator", "entity.name.function.decorator", "punctuation.definition.decorator", "punctuation.definition.annotation"],
+      "settings": { "foreground": "#C084FC" }
+    },
+    {
+      "name": "Parametros (Ice Blue)",
+      "scope": ["variable.parameter"],
+      "settings": { "foreground": "#93C5FD", "fontStyle": "italic" }
+    },
+    {
+      "name": "Variaveis (Silver Arrow)",
+      "scope": ["variable"],
+      "settings": { "foreground": "#E5E5E5" }
+    },
+    {
+      "name": "Self / This",
+      "scope": ["variable.language.special.self", "variable.language.this"],
+      "settings": { "foreground": "#00D2BE", "fontStyle": "italic" }
+    },
+    {
+      "name": "Propriedades e Atributos",
+      "scope": ["variable.other.property", "entity.other.attribute-name"],
+      "settings": { "foreground": "#C8CCCE" }
+    },
+    {
+      "name": "Operadores e Pontuacao",
+      "scope": ["keyword.operator", "punctuation"],
+      "settings": { "foreground": "#828A8F" }
+    },
+    {
+      "name": "Erros e Invalidos",
+      "scope": ["invalid", "invalid.illegal"],
+      "settings": { "foreground": "#FF3B30" }
+    }
+  ]
+}
