@@ -10,6 +10,10 @@
 
 *Superfícies em fibra de carbono para conforto visual prolongado, combinadas com o Verde Petronas e acentos de telemetria de alto contraste.*
 
+<br>
+
+![Preview do Tema Silver Arrows Carbon Dark](https://raw.githubusercontent.com/MayckGomes/silver-arrows-vscode-theme/exemple.png)
+
 </div>
 
 ---
