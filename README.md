@@ -12,7 +12,7 @@
 
 <br>
 
-![Preview do Tema Silver Arrows Carbon Dark](https://raw.githubusercontent.com/MayckGomes/silver-arrows-vscode-theme/exemple.png)
+![Preview do Tema Silver Arrows Carbon Dark](https://raw.githubusercontent.com/MayckGomes/silver-arrows-vscode-theme/main/exemple.png)
 
 </div>
 
